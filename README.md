@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Balamurali Krishna S
 ============================================================================================================================================
 
-Cybersecurity analyst
+Cybersecurity engineer
 ---------------------
 
 Aspiring Cybersecurity Professional | Python Enthusiast | Beginner Open Source Contributor | Constantly learning and exploring the world of technology and cybersecurity. Let's secure the digital realm, one commit at a time! 🛡️💻 #Cybersecurity #OpenSource #InfoSec
