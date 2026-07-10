@@ -52,7 +52,7 @@ $ whoami
 nightraven-x — Balamurali Krishna S
 
 $ cat role.txt
-Cybersecurity Intern — FISST (Forensics, Intelligence, Surveillance & Security Technologies)
+Cybersecurity Engineer — FISST (Forensics, Intelligence, Surveillance & Security Technologies)
 Chennai, IN | Feb 2025 – Present
 
 $ cat currently_learning.txt
@@ -129,7 +129,7 @@ infrastructure:
 ```bash
 $ cat experience.log
 FISST — Chennai, IN
-Cybersecurity Intern | Feb 2025 – Present
+Cybersecurity Engineer | Feb 2025 – Present
 
 HackersForYou — Delhi, IN
 Penetration Tester Intern | Aug 2023 – Oct 2023
