@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="188" viewBox="0 0 420 188" role="img" aria-labelledby="t">
+  <title id="t">OSCP+ from OffSec, issued December 2026, valid to December 2029</title>
+  <rect x="0.5" y="0.5" width="419" height="187" rx="8" fill="#0A0A0B" stroke="#262A27"/>
+  <path d="M1 36.5h418" stroke="#262A27"/>
+  <g fill="#9B9E99"><circle cx="20" cy="18.5" r="4.5"/><circle cx="36" cy="18.5" r="4.5"/><circle cx="52" cy="18.5" r="4.5"/></g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" fill="#9B9E99">
+    <text x="44" y="82" textLength="303"><tspan fill="#FF4848" font-weight="700">OSCP+</tspan> ........ <tspan fill="#E6E6E1">OffSec</tspan></text>
+    <text x="44" y="118" textLength="331">issued ....... <tspan fill="#E6E6E1">Dec 2026</tspan></text>
+    <text x="44" y="154" textLength="331">valid to ..... <tspan fill="#E6E6E1">Dec 2029</tspan></text>
+  </g>
+</svg>
